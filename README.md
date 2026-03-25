@@ -23,7 +23,7 @@ Caminho do screenshot: (assets/imagens/screnshot.png)
 
 URL da Solução no GitHub: [https://github.com/Uesile597/STUDIO-BELLA-SURIA.git]
 
-URL do site ao vivo: []
+URL do site ao vivo: [https://studiobellasuria.netlify.app]
 
 ## Meu Processo 
 
@@ -728,4 +728,4 @@ As pesquisas eram sempre muito boas, mas os debugs as vezes não eram 100% efica
 
 ### Autor
 
-- Website - [Uesile Alisson de Carvalho]()
+- Website - [Uesile Alisson de Carvalho](https://studiobellasuria.netlify.app)
