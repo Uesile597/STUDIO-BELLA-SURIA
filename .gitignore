@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+config.local.js
+preview-server.cjs
+node_modules/
+.netlify/

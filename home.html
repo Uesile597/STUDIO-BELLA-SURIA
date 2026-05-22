@@ -27,6 +27,8 @@
             <div id="underline-servicos" class="underline"></div>
             <a href="#depoimentos">Dpoimentos</a>
             <div id="underline-depoimentos" class="underline"></div>
+            <a href="#livro-visitas">Livro de Visitas</a>
+            <div id="underline-livro-visitas" class="underline"></div>
             <a href="#faq">FAQ</a>
             <div id="underline-faq" class="underline"></div>
             <a href="#footer">Contato</a>
@@ -66,6 +68,13 @@
                         <a class="menu-mobile-a" href="#depoimentos">
                             <i class="fa-solid fa-comments"></i> 
                             Depoimentos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="menu-mobile-a" href="#livro-visitas">
+                            <i class="fa-solid fa-heart"></i>
+                            Livro de Visitas
                         </a>
                     </li>
 
@@ -581,6 +590,53 @@
             </section>
         </div>
 
+        <div class="divisao">
+            <div class="linha-divisoria"></div>
+            <h2>Livro de Visitas</h2>
+            <div class="linha-divisoria"></div>
+        </div>
+
+        <section id="livro-visitas" class="livro-visitas">
+            <div class="livro-visitas-conteudo">
+                <div class="livro-visitas-intro">
+                    <span>Carinho de quem passou por aqui</span>
+                    <p>Deixe uma mensagem curta para o Studio Bella Suria e veja os recados mais recentes.</p>
+
+                    <div class="curtidas-box">
+                        <button id="botao-like" class="botao-like" type="button">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>Curtir</span>
+                        </button>
+                        <p><strong id="total-curtidas">0</strong> curtidas</p>
+                    </div>
+                </div>
+
+                <div class="livro-visitas-card">
+                    <form id="form-visita" class="form-visita">
+                        <label for="nome-visita">Nome</label>
+                        <input id="nome-visita" name="nome" type="text" maxlength="60" placeholder="Seu nome" required>
+
+                        <label for="mensagem-visita">Mensagem</label>
+                        <textarea id="mensagem-visita" name="mensagem" maxlength="300" rows="4" placeholder="Escreva sua mensagem em até 300 caracteres" required></textarea>
+
+                        <div class="form-visita-rodape">
+                            <span id="contador-mensagem">0/300</span>
+                            <button id="enviar-visita" type="submit">Enviar mensagem</button>
+                        </div>
+
+                        <p id="status-visita" class="status-visita" aria-live="polite"></p>
+                    </form>
+
+                    <div class="mensagens-visitas">
+                        <h3>Últimas mensagens</h3>
+                        <div id="lista-visitas" class="lista-visitas">
+                            <p class="mensagem-vazia">Carregando mensagens...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <div id="footer" class="footer">
             <div class="footer-1">
                 <h2>Bella Suria</h2>
@@ -594,6 +650,7 @@
                 <a href="#sobre-nos">Sobre Nós</a>
                 <a href="#servicos">Serviços</a>
                 <a href="#depoimentos">Dpoimentos</a>
+                <a href="#livro-visitas">Livro de Visitas</a>
                 <a href="#faq">FAQ</a>
             </div>
             <div class="linha-divisoria-footer"></div>
@@ -601,7 +658,7 @@
                 <h4>Contato</h4>
                 <div class="linha-divisoria-footer-card"></div>
                 <span><i class="fa-solid fa-phone"></i> (31) 99309-2298  -  Silvia Rodrigues</span>
-                <span><i class="fa-solid fa-phone"></i> (31) 97543-2766  -  Bruna Rafaella</span>
+                <span><i class="fa-solid fa-phone"></i> (31) 97543-2766  -  Bruna Rafaela</span>
                 <a href="https://www.instagram.com/studiobellasuria/"><i class="fa-brands fa-instagram"></i> @studiobellasuria</a>
                 <a href="https://wa.me/5531993092298?text=Olá,%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20serviço.">Fale Conosco !</a>
             </div>
