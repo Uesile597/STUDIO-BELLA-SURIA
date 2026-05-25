@@ -1153,3 +1153,470 @@ header {
         margin: 20px 0;
     }
 }
+
+/* Ajustes responsivos gerais para celulares, tablets e navegadores internos como o Instagram. */
+@media (max-width: 1024px) {
+    .header {
+        height: 72px;
+        min-height: 72px;
+        padding: 0 18px;
+    }
+
+    .header .logo h2 {
+        font-size: 24px;
+        line-height: 1;
+    }
+
+    .header .header-centro,
+    .header > .agendar {
+        display: none;
+    }
+
+    .sombra {
+        left: 0;
+        top: 0;
+        visibility: hidden;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        background: rgba(0, 0, 0, 0.26);
+        z-index: 2;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .sombra.ativo {
+        opacity: 1;
+        visibility: visible;
+        cursor: pointer;
+    }
+
+    .header .mobile {
+        display: block;
+    }
+
+    .header .mobile .button-menu {
+        top: 12px;
+        right: 16px;
+        width: 48px;
+        height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        border: none;
+        border-radius: 8px;
+        position: fixed;
+        z-index: 4;
+        box-shadow: 0 6px 18px rgba(54, 26, 0, 0.14);
+    }
+
+    .header .mobile .button-menu i {
+        font-size: 30px;
+        color: rgb(54, 26, 0);
+    }
+
+    .header .mobile .menu-mobile {
+        position: fixed;
+        top: 50%;
+        left: -110%;
+        width: min(88vw, 340px);
+        max-height: 82dvh;
+        overflow-y: auto;
+        background: rgb(243, 219, 202);
+        padding: 24px;
+        border-radius: 18px;
+        border: solid 1px white;
+        transition: all 0.3s ease-in-out;
+        z-index: 3;
+        transform: translateY(-50%);
+    }
+
+    .header .mobile .menu-mobile.ativo {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .header .mobile .menu-mobile h2 {
+        text-align: center;
+        color: rgb(77, 35, 0);
+        margin-bottom: 12px;
+        white-space: normal;
+    }
+
+    .header .mobile .menu-mobile ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header .mobile .menu-mobile a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: rgb(77, 35, 0);
+        min-height: 42px;
+    }
+
+    .header .mobile .menu-mobile .agendar {
+        justify-content: center;
+        color: white;
+        background-color: rgb(83, 52, 16);
+        border-radius: 8px;
+    }
+
+    .banner img {
+        height: min(620px, 86dvh);
+        min-height: 520px;
+    }
+
+    .banner .conteudo-banner {
+        width: min(88vw, 520px);
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -46%);
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .banner .conteudo-banner h1 {
+        font-size: 42px;
+        line-height: 1.08;
+        text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .banner .conteudo-banner h3,
+    .banner .conteudo-banner p {
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .banner .conteudo-banner .button-banner {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .banner .conteudo-banner .button-banner a {
+        min-height: 42px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 14px;
+    }
+
+    .divisao {
+        gap: 16px;
+        padding: 0 16px;
+    }
+
+    .divisao h2 {
+        white-space: normal;
+        text-align: center;
+        line-height: 1.2;
+        font-size: 24px;
+    }
+
+    .conteudo-sobre-nos {
+        padding: 0 16px;
+    }
+
+    .conteudo-sobre-nos .cards {
+        width: 100%;
+    }
+
+    .conteudo-sobre-nos .cards .card {
+        width: min(100%, 330px);
+        min-height: 320px;
+        height: auto;
+    }
+
+    .conteudo-sobre-nos .cards .card h3 {
+        white-space: normal;
+        text-align: center;
+    }
+
+    .conteudo-sobre-nos .cards img {
+        width: min(100%, 430px);
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .servicos {
+        padding: 0 14px;
+    }
+
+    .servicos .topo-servicos {
+        width: 100%;
+        max-width: 680px;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0;
+    }
+
+    .servicos .topo-servicos button {
+        min-width: 0;
+        min-height: 46px;
+        padding: 8px 10px;
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .servicos .corpo-servicos {
+        width: 100%;
+        gap: 18px;
+    }
+
+    .servicos .corpo-servicos .card-servico {
+        width: min(100%, 290px);
+        height: auto;
+        min-height: 480px;
+        padding: 0 22px 18px;
+    }
+
+    .servicos .corpo-servicos .card-servico img {
+        width: calc(100% + 44px);
+        max-width: none;
+        height: 220px;
+    }
+
+    .servicos .corpo-servicos .card-servico:hover {
+        padding: 0 22px 18px;
+    }
+
+    .depoimentos {
+        height: auto;
+        min-height: 0;
+        padding: 0 14px 24px;
+        mask-image: none;
+    }
+
+    .depoimentos .carrossel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin: 0 0 16px;
+        position: static;
+    }
+
+    .depoimentos .carrossel .depoimento,
+    .depoimentos .carrossel .depoimento-1,
+    .depoimentos .carrossel .depoimento-2 {
+        position: static;
+        animation: none;
+        width: 100%;
+        height: auto;
+        min-height: 230px;
+    }
+
+    .depoimentos .depoimento:hover {
+        padding: 30px;
+    }
+
+    .footer {
+        height: auto;
+        align-items: stretch;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 22px;
+    }
+
+    .footer .linha-divisoria-footer {
+        display: none;
+    }
+
+    .footer .footer-1,
+    .footer .footer-2,
+    .footer .footer-3,
+    .footer .footer-4 {
+        width: calc(50% - 12px);
+        min-width: 260px;
+    }
+
+    .footer .linha-divisoria-footer-card {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .footer a,
+    .footer span {
+        overflow-wrap: anywhere;
+        line-height: 1.45;
+    }
+}
+
+@media (max-width: 640px) {
+    .header {
+        height: 66px;
+        min-height: 66px;
+        padding: 0 14px;
+    }
+
+    .header .logo h2 {
+        font-size: 21px;
+    }
+
+    .header .mobile .button-menu {
+        top: 10px;
+        right: 12px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .banner img {
+        min-height: 560px;
+        height: 88dvh;
+    }
+
+    .banner .conteudo-banner {
+        width: 92vw;
+        transform: translate(-50%, -42%);
+    }
+
+    .banner .conteudo-banner h1 {
+        font-size: 34px;
+    }
+
+    .banner .conteudo-banner p {
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .banner .conteudo-banner .button-banner {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .banner .conteudo-banner .button-banner a {
+        width: min(100%, 260px);
+    }
+
+    .divisao {
+        gap: 10px;
+        padding: 0 12px;
+        margin-top: 24px;
+        margin-bottom: 22px;
+    }
+
+    .divisao h2 {
+        font-size: 20px;
+    }
+
+    .conteudo-sobre-nos .cards .card {
+        width: 100%;
+    }
+
+    .conteudo-sobre-nos .cards .card i {
+        font-size: 72px;
+    }
+
+    .servicos .topo-servicos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        max-width: 360px;
+    }
+
+    .servicos .topo-servicos .btn-servico-pe,
+    .servicos .topo-servicos .btn-servico-ce,
+    .servicos .topo-servicos .btn-servico-cd,
+    .servicos .topo-servicos .btn-servico-pd {
+        border: solid 1px;
+        border-radius: 8px;
+    }
+
+    .servicos .corpo-servicos .card-servico {
+        width: 100%;
+        max-width: 330px;
+        min-height: 0;
+    }
+
+    .servicos .corpo-servicos .card-servico img {
+        height: 210px;
+    }
+
+    .depoimentos .carrossel {
+        grid-template-columns: 1fr;
+    }
+
+    .depoimentos .carrossel .depoimento {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .livro-visitas {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .livro-visitas .livro-visitas-conteudo {
+        gap: 16px;
+    }
+
+    .livro-visitas .livro-visitas-intro,
+    .livro-visitas .livro-visitas-card {
+        padding: 18px;
+    }
+
+    .livro-visitas .livro-visitas-intro span {
+        font-size: 25px;
+    }
+
+    .livro-visitas .livro-visitas-card {
+        gap: 18px;
+    }
+
+    .livro-visitas .form-visita-rodape {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .livro-visitas .form-visita-rodape button,
+    .livro-visitas .botao-like {
+        width: 100%;
+    }
+
+    .livro-visitas .curtidas-box {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .footer {
+        padding: 26px 18px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footer .footer-1,
+    .footer .footer-2,
+    .footer .footer-3,
+    .footer .footer-4 {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .header .logo h2 {
+        font-size: 19px;
+        max-width: 230px;
+    }
+
+    .banner .conteudo-banner h1 {
+        font-size: 30px;
+    }
+
+    .banner .conteudo-banner h3 {
+        font-size: 17px;
+    }
+
+    .servicos .topo-servicos button {
+        font-size: 14px;
+        padding: 8px 6px;
+    }
+
+    .livro-visitas .livro-visitas-intro,
+    .livro-visitas .livro-visitas-card {
+        padding: 14px;
+    }
+}
